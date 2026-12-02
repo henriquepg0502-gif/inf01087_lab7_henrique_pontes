@@ -1,0 +1,11 @@
+=== PARTE 2 - PROMPT SIMPLES ===
+Explique o que é recursão na computação.
+
+=== PARTE 2 - PROMPT ELABORADO ===
+Estou cursando o primeiro semestre de Ciência da Computação e preciso entender o conceito de recursão. Explique o tema para um estudante iniciante usando uma analogia do dia a dia, apresente a estrutura obrigatória de uma função recursiva (caso base e passo recursivo) em tópicos curtos e finalize com um exemplo simples em pseudocódigo.
+
+=== PARTE 3 - GERAÇÃO DE CÓDIGO ===
+Escreva um programa que implemente uma busca binária em uma lista de números.
+
+=== PARTE 4 - PROMPT MELHORADO ===
+Escreva um programa em Python 3 que implemente a busca binária. O código deve ser voltado para estudantes iniciantes, conter comentários explicando cada etapa lógica, incluir tratamento de erros (verificar se a lista está vazia ou desordenada e lançar ValueError nesses casos) e trazer ao final 3 exemplos de entrada e saída.
